@@ -48,6 +48,7 @@ the [dl4to](https://github.com/dl4to/dl4to) library.
 * [metric_threads](https://sourceforge.net/p/nl10/code/HEAD/tree/cq-code/common/metric_threads.py) - Module for generating internal and external metric threads.
 * [cadqueryhelper](https://github.com/medicationforall/cadqueryhelper) - Cadquery Shape primitive library and other helper scripts
   * [cqterrain](https://github.com/medicationforall/cqterrain) - Part library for wargaming terrain pieces. Uses cadqueryhelper and cqMore.
+* [PartSpec](https://github.com/rrrrrremy/partspec-mcp) - Free registry of 13,635 STEP CAD models and 80 parametric generators with `part.json` frames, datums, SPDX licenses, and CadQuery placement output over REST or MCP (no login required).
 
 ## Miscellaneous
 
